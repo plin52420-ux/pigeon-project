@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm create:*)",
+      "Bash(npx --yes create-vite . --template vue --overwrite)",
+      "Bash(npm install:*)",
+      "Bash(npm run:*)",
+      "Bash(npx kill-port:*)"
+    ]
+  }
+}
